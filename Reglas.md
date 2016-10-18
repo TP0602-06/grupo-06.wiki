@@ -1,4 +1,4 @@
-Las reglas son los elementos que nos permitirán darle forma a los juegos. Cada juego estará formado por un conjunto de estar reglas. La evaluación de este conjunto de reglar permitirá definir si se alcanzo el objetivo del juego.
+Las reglas son los elementos que nos permitirán definir los objetivos de los juegos. Cada juego estará formado por un conjunto de estar reglas. La evaluación de este conjunto de reglar permitirá definir si se alcanzo el objetivo del juego.
 Cada regla actuara sobre una región o conjunto de nodos. Se considerara valida solo si todos los nodos de la región cumplen con la condición de la regla.
 
 ## Reglas aritméticas
