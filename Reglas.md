@@ -14,13 +14,13 @@ Esta regla validara que el producto de los contenidos de los nodos de la región
 Este conjunto de reglas realizara validaciones sobre grafos cerrados.
 
 ### EdgesInternalToRegionCountRule
-
+Esta regla verifica la cantidad de aristas internas en una región sea un cierto numero. 
 
 ### NoCycleRule
 Esta regla validara que no haya ningún ciclo o camino cerrado en la región sobre la que aplica.
 
 ### NoNotVisitedAdjacentNodesInSameRegionRule
-
+Esta regla verifica que no exista dos nodos adyacentes no visitado (sin ninguna arista) en una misma región.
 
 ### OneCycleRule
 Esta regla validara que exista un único ciclo o camino cerrado en la región sobre la que aplica.
@@ -41,6 +41,7 @@ Esta regla validara que todos los nodos de la región tengan una cantidad determ
 ### ValidInputValueRule
 Esta regla validara que el contendido de todos los nodos de la región sobre la que aplica se encuentren dentro de un conjunto de valores.
 
+## Reglas de Region
 ### NoDuplicatesRule
 Esta regla validara que no haya contendido repetido en los nodos de la región sobre la que aplica.
 
