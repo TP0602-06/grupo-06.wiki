@@ -42,6 +42,12 @@ Esta regla validara que todos los nodos de la región tengan una cantidad determ
 Esta regla validara que el contendido de todos los nodos de la región sobre la que aplica se encuentren dentro de un conjunto de valores.
 
 ## Reglas de Region
+### ConsecutiveNumbersRule
+Esta regla validara que todos los nodos de la región tengan valores numéricos consecutivos.
+
+### DistanceBetweenDuplicatesRule
+Esta regla validara que los nodos duplicados de la región estén a una distancia igual o mayor al valor del nodo duplicado. La distancia se mide en base a el orden de los nodos en la región.
+
 ### NoDuplicatesRule
 Esta regla validara que no haya contendido repetido en los nodos de la región sobre la que aplica.
 
