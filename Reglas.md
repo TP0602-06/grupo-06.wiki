@@ -13,6 +13,9 @@ Esta regla validara que el producto de los contenidos de los nodos de la región
 ## Reglas de ciclos
 Este conjunto de reglas realizara validaciones sobre grafos cerrados.
 
+### ConsecutiveNumbersChainRule
+Esta regla verifica que las cadenas de celdas estén formadas por números consecutivos.
+
 ### EdgesInternalToRegionCountRule
 Esta regla verifica la cantidad de aristas internas en una región sea un cierto numero. 
 
